@@ -28,7 +28,7 @@ func (c LatencyConfig) NetworkIntraDatacenter2014() LatencyConfig {
 
 func (c LatencyConfig) BlockstoreFastSSD2014() LatencyConfig {
 	const iops = 100000
-	c.BlockstoreLatency = (1 / iops) * time.Second
+	c.BlockstoreLatency = time.Second / iops
 	return c
 }
 
